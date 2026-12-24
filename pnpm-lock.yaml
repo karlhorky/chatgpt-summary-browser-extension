@@ -3805,8 +3805,8 @@ packages:
   package-json-from-dist@1.0.0:
     resolution: {integrity: sha512-dATvCeZN/8wQsGywez1mzHtTlP22H8OEfPrVMLNr4/eGa+ijtLn/6M5f0dY8UKNrC2O9UCU6SSoG3qRKnt7STw==}
 
-  papaparse@5.4.1:
-    resolution: {integrity: sha512-HipMsgJkZu8br23pW15uvo6sib6wne/4woLZPlFf3rpDyMe9ywEXUsuD7+6K9PRkJlVT51j/sCOYDKGGS3ZJrw==}
+  papaparse@5.7.2:
+    resolution: {integrity: sha512-yRPSoKeuvndaxIyK7YYBQ0ZA9OvF7DkDIH4PYB5Ro7lUi3nB8hQhqELHlJ1DwyrTa25jORyhyiG0OsN1RbBdhA==}
 
   parent-module@1.0.1:
     resolution: {integrity: sha512-GQ2EWRpQV8/o+Aw8YqtfZZPfNRWZYkbidE9k5rpl/hC3vtHHBfGm2Ifi6qWV+coDGkrUKZAxE3Lot5kcsRlh+g==}
@@ -7766,7 +7766,7 @@ snapshots:
   csv-loader@3.0.5:
     dependencies:
       loader-utils: 2.0.4
-      papaparse: 5.4.1
+      papaparse: 5.7.2
 
   damerau-levenshtein@1.0.8: {}
 
@@ -9422,7 +9422,7 @@ snapshots:
 
   package-json-from-dist@1.0.0: {}
 
-  papaparse@5.4.1: {}
+  papaparse@5.7.2: {}
 
   parent-module@1.0.1:
     dependencies:
